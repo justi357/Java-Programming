@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Java Programming Practice
 
 This repository contains my Java programming solutions as part of my placement preparation.
@@ -10,6 +10,5 @@ I am solving Java programming questions to improve my logical thinking, problem-
 
 **Total Programs:** 25
 
-=======
 # Java-Programming
->>>>>>> 4355c8c2819053f1f4b764589ec594239a93e9fa
+
