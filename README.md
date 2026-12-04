@@ -8,7 +8,7 @@ I am solving Java programming questions to improve my logical thinking, problem-
 
 **Language:** Java
 
-**Total Programs:** 25
+**Total Programs:** 25 +20
 
 # Java-Programming
 
