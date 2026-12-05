@@ -7,5 +7,6 @@ public class Q3 {
         System.out.print("Enter your second number: ");
         int num2 = sc.nextInt();
         System.out.println("The product of " + num1 + " and " + num2 + " is " + (num1 * num2));
+        sc.close();
     }
 }
